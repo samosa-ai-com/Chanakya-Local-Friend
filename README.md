@@ -139,6 +139,7 @@ This file defines the MCP servers Chanakya can connect to. The example file alre
 - `mcp_websearch`
 - `mcp_fetch`
 - `mcp_calculator`
+- `floo`
 - `mcp_code_execution`
 - `mcp_filesystem`
 - `mcp_git`
@@ -150,6 +151,8 @@ This file defines the MCP servers Chanakya can connect to. The example file alre
 - `mcp_timer`
 - `mcp_work_tools`
 - `mcp_artifact_tools`
+
+The `floo` entry is optional. Floo (https://getfloo.com/docs/guides/mcp) is a remote MCP server at `https://api.getfloo.com/mcp` for building and running production web apps with an agent: hosting, Postgres, auth, scheduled jobs and storage. Because the tool loader currently supports stdio only, the entry bridges to it with `mcp-remote` (requires `npx`). Set `FLOO_KEY` to your Floo API key in the environment before starting the stack, and remove the `floo` entry if you do not use Floo.
 
 If you add or remove MCP servers, restart the stack afterward so the tool loader reconnects using the updated config.
 

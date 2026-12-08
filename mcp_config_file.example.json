@@ -26,6 +26,22 @@
       "transport": "stdio",
       "env": {}
     },
+    "floo": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://api.getfloo.com/mcp",
+        "--transport",
+        "http-only",
+        "--header",
+        "Authorization: Bearer ${FLOO_KEY}"
+      ],
+      "transport": "stdio",
+      "env": {
+        "FLOO_KEY": ""
+      }
+    },
     "mcp_code_execution": {
       "command": "python",
       "args": [
